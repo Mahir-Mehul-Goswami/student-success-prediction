@@ -1,0 +1,26 @@
+comparison,metric,estimate,lower,upper,bootstrap_repeats,interpretation
+Majority baseline,macro_f1,0.0,0.0,0.0,1000,first semester minus enrolment
+Majority baseline,balanced_accuracy,0.0,0.0,0.0,1000,first semester minus enrolment
+Majority baseline,dropout_recall,0.0,0.0,0.0,1000,first semester minus enrolment
+Majority baseline,log_loss,0.0,0.0,0.0,1000,first semester minus enrolment
+Majority baseline,multiclass_brier,0.0,0.0,0.0,1000,first semester minus enrolment
+Logistic regression,macro_f1,0.1673971666602579,0.13401561311498972,0.20403868254624136,1000,first semester minus enrolment
+Logistic regression,balanced_accuracy,0.16857484968816672,0.1325929972007882,0.20732365106143852,1000,first semester minus enrolment
+Logistic regression,dropout_recall,0.14084507042253525,0.08098591549295775,0.20774647887323938,1000,first semester minus enrolment
+Logistic regression,log_loss,-0.26177561059763477,-0.2985397216934717,-0.2270594986552289,1000,first semester minus enrolment
+Logistic regression,multiclass_brier,-0.17376216919857018,-0.19710280166344046,-0.15174633061012008,1000,first semester minus enrolment
+Random forest,macro_f1,0.15760336613280945,0.11927257193876209,0.1948144661191561,1000,first semester minus enrolment
+Random forest,balanced_accuracy,0.15448519875525873,0.11584449340493079,0.1921479586369731,1000,first semester minus enrolment
+Random forest,dropout_recall,0.10563380281690149,0.04929577464788726,0.16549295774647882,1000,first semester minus enrolment
+Random forest,log_loss,-0.19847244715625634,-0.22131848666628828,-0.17511609885828955,1000,first semester minus enrolment
+Random forest,multiclass_brier,-0.13709643405818062,-0.15312951837670014,-0.12143089764289132,1000,first semester minus enrolment
+Calibrated CV winner,macro_f1,0.18081626663638356,0.14222966316839716,0.21872187755425615,1000,first semester minus enrolment
+Calibrated CV winner,balanced_accuracy,0.15694484693718724,0.12298916713329106,0.1914078112250918,1000,first semester minus enrolment
+Calibrated CV winner,dropout_recall,0.14084507042253525,0.07746478873239437,0.20431338028169013,1000,first semester minus enrolment
+Calibrated CV winner,log_loss,-0.21749516174874073,-0.24847518254360315,-0.18453348040379083,1000,first semester minus enrolment
+Calibrated CV winner,multiclass_brier,-0.14710840702641487,-0.16920712250829223,-0.1250117617026213,1000,first semester minus enrolment
+CV-selected primary,macro_f1,0.15760336613280945,0.11927257193876209,0.1948144661191561,1000,first semester minus enrolment
+CV-selected primary,balanced_accuracy,0.15448519875525873,0.11584449340493079,0.1921479586369731,1000,first semester minus enrolment
+CV-selected primary,dropout_recall,0.10563380281690149,0.04929577464788726,0.16549295774647882,1000,first semester minus enrolment
+CV-selected primary,log_loss,-0.19847244715625634,-0.22131848666628828,-0.17511609885828955,1000,first semester minus enrolment
+CV-selected primary,multiclass_brier,-0.13709643405818062,-0.15312951837670014,-0.12143089764289132,1000,first semester minus enrolment

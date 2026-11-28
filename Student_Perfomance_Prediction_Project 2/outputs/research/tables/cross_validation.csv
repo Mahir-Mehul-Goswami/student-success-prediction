@@ -1,0 +1,31 @@
+stage,model,parameters,mean_cv_macro_f1,std_cv_macro_f1,selected_parameters
+Enrolment,Majority baseline,{},0.22201273668881658,0.00018733422779423448,True
+Enrolment,Logistic regression,"{""model__C"": 0.1, ""model__class_weight"": null}",0.48428137455642,0.014660200687880506,False
+Enrolment,Logistic regression,"{""model__C"": 0.1, ""model__class_weight"": ""balanced""}",0.5149498780741509,0.0187482065219176,False
+Enrolment,Logistic regression,"{""model__C"": 1.0, ""model__class_weight"": null}",0.4926677037288022,0.018431973677284583,False
+Enrolment,Logistic regression,"{""model__C"": 1.0, ""model__class_weight"": ""balanced""}",0.5154912894456016,0.01676932725753162,True
+Enrolment,Logistic regression,"{""model__C"": 10.0, ""model__class_weight"": null}",0.4910312233218804,0.01916387684385899,False
+Enrolment,Logistic regression,"{""model__C"": 10.0, ""model__class_weight"": ""balanced""}",0.513533121940404,0.015231452298505742,False
+Enrolment,Random forest,"{""model__class_weight"": null, ""model__max_depth"": null, ""model__min_samples_leaf"": 1}",0.4534886579748722,0.021673860340852585,False
+Enrolment,Random forest,"{""model__class_weight"": null, ""model__max_depth"": null, ""model__min_samples_leaf"": 5}",0.4187341419107435,0.01394716436030197,False
+Enrolment,Random forest,"{""model__class_weight"": null, ""model__max_depth"": 12, ""model__min_samples_leaf"": 1}",0.4207412896123513,0.017866559642492716,False
+Enrolment,Random forest,"{""model__class_weight"": null, ""model__max_depth"": 12, ""model__min_samples_leaf"": 5}",0.41624157368873804,0.01058853099574642,False
+Enrolment,Random forest,"{""model__class_weight"": ""balanced"", ""model__max_depth"": null, ""model__min_samples_leaf"": 1}",0.46052849020869757,0.01654877570816482,False
+Enrolment,Random forest,"{""model__class_weight"": ""balanced"", ""model__max_depth"": null, ""model__min_samples_leaf"": 5}",0.5242717565334474,0.010512466811841087,True
+Enrolment,Random forest,"{""model__class_weight"": ""balanced"", ""model__max_depth"": 12, ""model__min_samples_leaf"": 1}",0.5190521341807178,0.022013862139042318,False
+Enrolment,Random forest,"{""model__class_weight"": ""balanced"", ""model__max_depth"": 12, ""model__min_samples_leaf"": 5}",0.5224443046201557,0.018198736794996163,False
+First semester,Majority baseline,{},0.22201273668881658,0.00018733422779423448,True
+First semester,Logistic regression,"{""model__C"": 0.1, ""model__class_weight"": null}",0.6014121721600798,0.007578720031606438,False
+First semester,Logistic regression,"{""model__C"": 0.1, ""model__class_weight"": ""balanced""}",0.6410297572312229,0.020212820536684342,True
+First semester,Logistic regression,"{""model__C"": 1.0, ""model__class_weight"": null}",0.6150380707477325,0.0089270866450084,False
+First semester,Logistic regression,"{""model__C"": 1.0, ""model__class_weight"": ""balanced""}",0.6357101807059695,0.01989382685054591,False
+First semester,Logistic regression,"{""model__C"": 10.0, ""model__class_weight"": null}",0.6085687431076287,0.008531757636955647,False
+First semester,Logistic regression,"{""model__C"": 10.0, ""model__class_weight"": ""balanced""}",0.6306770018934879,0.019854397795490804,False
+First semester,Random forest,"{""model__class_weight"": null, ""model__max_depth"": null, ""model__min_samples_leaf"": 1}",0.5864373156842971,0.018753253484825132,False
+First semester,Random forest,"{""model__class_weight"": null, ""model__max_depth"": null, ""model__min_samples_leaf"": 5}",0.5410870627257834,0.015167714438457278,False
+First semester,Random forest,"{""model__class_weight"": null, ""model__max_depth"": 12, ""model__min_samples_leaf"": 1}",0.5428466857750582,0.015552877795608815,False
+First semester,Random forest,"{""model__class_weight"": null, ""model__max_depth"": 12, ""model__min_samples_leaf"": 5}",0.5248880429783347,0.01236897204436702,False
+First semester,Random forest,"{""model__class_weight"": ""balanced"", ""model__max_depth"": null, ""model__min_samples_leaf"": 1}",0.5891978310909582,0.02052856203971127,False
+First semester,Random forest,"{""model__class_weight"": ""balanced"", ""model__max_depth"": null, ""model__min_samples_leaf"": 5}",0.6394922040976756,0.021044981736391286,False
+First semester,Random forest,"{""model__class_weight"": ""balanced"", ""model__max_depth"": 12, ""model__min_samples_leaf"": 1}",0.6425286431138597,0.014333187413463372,True
+First semester,Random forest,"{""model__class_weight"": ""balanced"", ""model__max_depth"": 12, ""model__min_samples_leaf"": 5}",0.6349976388132441,0.016733291725436163,False

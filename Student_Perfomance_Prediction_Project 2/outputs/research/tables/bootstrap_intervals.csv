@@ -1,0 +1,41 @@
+stage,model,metric,estimate,lower,upper,bootstrap_repeats,interpretation
+Enrolment,Majority baseline,macro_f1,0.22205476011052497,0.22205476011052497,0.22205476011052497,1000,held-out estimate
+Enrolment,Majority baseline,balanced_accuracy,0.3333333333333333,0.3333333333333333,0.3333333333333333,1000,held-out estimate
+Enrolment,Majority baseline,dropout_recall,0.0,0.0,0.0,1000,held-out estimate
+Enrolment,Majority baseline,log_loss,17.288901630446816,17.288901630446812,17.288901630446812,1000,held-out estimate
+Enrolment,Majority baseline,multiclass_brier,1.001129943502825,1.001129943502825,1.001129943502825,1000,held-out estimate
+Enrolment,Logistic regression,macro_f1,0.4936645007304013,0.45964785581585665,0.5267143525646948,1000,held-out estimate
+Enrolment,Logistic regression,balanced_accuracy,0.500187150774917,0.46412546777673164,0.5347449079490747,1000,held-out estimate
+Enrolment,Logistic regression,dropout_recall,0.5035211267605634,0.4470950704225352,0.5598591549295775,1000,held-out estimate
+Enrolment,Logistic regression,log_loss,0.983696615504082,0.9448357381791496,1.0213249656305936,1000,held-out estimate
+Enrolment,Logistic regression,multiclass_brier,0.5902923657921706,0.5644606762078141,0.6139307253400765,1000,held-out estimate
+Enrolment,Random forest,macro_f1,0.4833870979940902,0.4481974889941006,0.515863510152219,1000,held-out estimate
+Enrolment,Random forest,balanced_accuracy,0.48550575200541585,0.4502699031158216,0.5180316573401916,1000,held-out estimate
+Enrolment,Random forest,dropout_recall,0.5316901408450704,0.47183098591549294,0.5845950704225351,1000,held-out estimate
+Enrolment,Random forest,log_loss,0.9728748552538155,0.9508559369718258,0.9956395587904616,1000,held-out estimate
+Enrolment,Random forest,multiclass_brier,0.5793741719881068,0.5637876264394402,0.5943689813719444,1000,held-out estimate
+Enrolment,Calibrated CV winner,macro_f1,0.42995093589513883,0.39915615331776544,0.45974585281605707,1000,held-out estimate
+Enrolment,Calibrated CV winner,balanced_accuracy,0.44881715232342856,0.42090830804476437,0.4738901321071366,1000,held-out estimate
+Enrolment,Calibrated CV winner,dropout_recall,0.5070422535211268,0.4471830985915493,0.5633802816901409,1000,held-out estimate
+Enrolment,Calibrated CV winner,log_loss,0.9193731814529358,0.8922528267460819,0.9469622307551979,1000,held-out estimate
+Enrolment,Calibrated CV winner,multiclass_brier,0.544886422141806,0.5255530003960985,0.5643073713207893,1000,held-out estimate
+First semester,Majority baseline,macro_f1,0.22205476011052497,0.22205476011052497,0.22205476011052497,1000,held-out estimate
+First semester,Majority baseline,balanced_accuracy,0.3333333333333333,0.3333333333333333,0.3333333333333333,1000,held-out estimate
+First semester,Majority baseline,dropout_recall,0.0,0.0,0.0,1000,held-out estimate
+First semester,Majority baseline,log_loss,17.288901630446816,17.288901630446812,17.288901630446812,1000,held-out estimate
+First semester,Majority baseline,multiclass_brier,1.001129943502825,1.001129943502825,1.001129943502825,1000,held-out estimate
+First semester,Logistic regression,macro_f1,0.6610616673906592,0.6309548338503492,0.6930400553812411,1000,held-out estimate
+First semester,Logistic regression,balanced_accuracy,0.6687620004630838,0.6364706005939925,0.7029750384689537,1000,held-out estimate
+First semester,Logistic regression,dropout_recall,0.6443661971830986,0.5880281690140845,0.6971830985915493,1000,held-out estimate
+First semester,Logistic regression,log_loss,0.7219210049064473,0.6828816902264846,0.763282217100943,1000,held-out estimate
+First semester,Logistic regression,multiclass_brier,0.4165301965936004,0.39231387191996725,0.4401159074589882,1000,held-out estimate
+First semester,Random forest,macro_f1,0.6409904641268996,0.6068748785197887,0.6743961461375936,1000,held-out estimate
+First semester,Random forest,balanced_accuracy,0.6399909507606746,0.6049422159039213,0.6745475731057089,1000,held-out estimate
+First semester,Random forest,dropout_recall,0.6373239436619719,0.5774647887323944,0.6902288732394365,1000,held-out estimate
+First semester,Random forest,log_loss,0.7744024080975591,0.74714806833524,0.8031846512051523,1000,held-out estimate
+First semester,Random forest,multiclass_brier,0.4422777379299262,0.4234453124666669,0.461142621351336,1000,held-out estimate
+First semester,Calibrated CV winner,macro_f1,0.6107672025315224,0.5764084063677489,0.6449434943102665,1000,held-out estimate
+First semester,Calibrated CV winner,balanced_accuracy,0.6057619992606158,0.5749933571996498,0.6381211765694578,1000,held-out estimate
+First semester,Calibrated CV winner,dropout_recall,0.647887323943662,0.5880281690140845,0.7007042253521126,1000,held-out estimate
+First semester,Calibrated CV winner,log_loss,0.701878019704195,0.6640083076793669,0.7406186804474469,1000,held-out estimate
+First semester,Calibrated CV winner,multiclass_brier,0.3977780151153912,0.37313627797847887,0.42260340191035495,1000,held-out estimate

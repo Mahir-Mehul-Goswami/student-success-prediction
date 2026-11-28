@@ -1,0 +1,43 @@
+feature,importance,std,stage,model
+Course,0.025702281902066887,0.0071455272308849115,Enrolment,Random forest
+Previous qualification (grade),0.010020652324138091,0.006706477116947133,Enrolment,Random forest
+Age at enrollment,0.0084961456442121,0.012104652905491627,Enrolment,Random forest
+Admission grade,0.006900193893687756,0.006832621399773571,Enrolment,Random forest
+Mother's qualification,0.006761526747178936,0.003555198510003757,Enrolment,Random forest
+Mother's occupation,0.004592562461351718,0.006168454815533379,Enrolment,Random forest
+Daytime/evening attendance,0.004346647141887533,0.0034662482890580764,Enrolment,Random forest
+Marital status,0.002868901467872309,0.004147811184323174,Enrolment,Random forest
+Displaced,0.0026361604235182077,0.006885532917054924,Enrolment,Random forest
+Gender,0.0009639126593655289,0.007739004364204163,Enrolment,Random forest
+Previous qualification,0.0003684206609733287,0.006014601282690037,Enrolment,Random forest
+Application order,0.00021142448843864404,0.003224496945493752,Enrolment,Random forest
+Educational special needs,-0.00030993754958321686,0.0006441381076194514,Enrolment,Random forest
+Nacionality,-0.000863824712461575,0.00046558370444370085,Enrolment,Random forest
+International,-0.0011306263358947688,0.0008424661404276353,Enrolment,Random forest
+Father's occupation,-0.0011719712047238873,0.00730656751211795,Enrolment,Random forest
+Application mode,-0.0011818502954987042,0.009953576200632986,Enrolment,Random forest
+Father's qualification,-0.008900960102273092,0.0019815245008057893,Enrolment,Random forest
+Curricular units 1st sem (approved),0.108842792043283,0.010251919585586635,First semester,Random forest
+Curricular units 1st sem (evaluations),0.033883022336239646,0.009849931122863769,First semester,Random forest
+Curricular units 1st sem (grade),0.026177476552950572,0.008606375626678386,First semester,Random forest
+Course,0.01954106535094017,0.004872931514453275,First semester,Random forest
+Application mode,0.016641109115044794,0.007379618342164413,First semester,Random forest
+Curricular units 1st sem (enrolled),0.015971225158843992,0.005619092637979406,First semester,Random forest
+Age at enrollment,0.010439924107946585,0.007937340621689335,First semester,Random forest
+Father's occupation,0.01026754079097405,0.004971583904962741,First semester,Random forest
+Mother's occupation,0.009768746995879873,0.007850212385373234,First semester,Random forest
+Mother's qualification,0.00722995467235289,0.003974778039209132,First semester,Random forest
+Application order,0.006748823076343491,0.004079515674570179,First semester,Random forest
+Previous qualification (grade),0.006604771064938753,0.0054980246877722,First semester,Random forest
+Displaced,0.006200187259490786,0.004152316862135481,First semester,Random forest
+Admission grade,0.005024174004926152,0.0042459076487227935,First semester,Random forest
+Father's qualification,0.0043590165720277406,0.0031427909599229783,First semester,Random forest
+Daytime/evening attendance,0.0031956962693173384,0.003125149995648675,First semester,Random forest
+Curricular units 1st sem (credited),0.0017395094592669192,0.0032303594693127474,First semester,Random forest
+Previous qualification,0.001712223363701071,0.0043134071102834785,First semester,Random forest
+Gender,0.0005274682571444033,0.004277172041214634,First semester,Random forest
+International,0.00021367467949144902,0.0010302443170620535,First semester,Random forest
+Nacionality,0.0,0.0,First semester,Random forest
+Educational special needs,-1.4624404598717611e-05,4.3873213796152824e-05,First semester,Random forest
+Curricular units 1st sem (without evaluations),-0.001675358514926706,0.0014506877217018578,First semester,Random forest
+Marital status,-0.0024599758348084364,0.0036483404981235016,First semester,Random forest

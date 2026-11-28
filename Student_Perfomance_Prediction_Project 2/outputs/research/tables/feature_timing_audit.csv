@@ -1,0 +1,37 @@
+feature,timing,reason,encoding,primary_model_included
+Marital status,enrolment,Static entry variable; verify availability locally,categorical,True
+Application mode,enrolment,Static entry variable; verify availability locally,categorical,True
+Application order,enrolment,Static entry variable; verify availability locally,numeric,True
+Course,enrolment,Static entry variable; verify availability locally,categorical,True
+Daytime/evening attendance,enrolment,Static entry variable; verify availability locally,categorical,True
+Previous qualification,enrolment,Static entry variable; verify availability locally,categorical,True
+Previous qualification (grade),enrolment,Static entry variable; verify availability locally,numeric,True
+Nacionality,enrolment,Static entry variable; verify availability locally,categorical,True
+Mother's qualification,enrolment,Static entry variable; verify availability locally,categorical,True
+Father's qualification,enrolment,Static entry variable; verify availability locally,categorical,True
+Mother's occupation,enrolment,Static entry variable; verify availability locally,categorical,True
+Father's occupation,enrolment,Static entry variable; verify availability locally,categorical,True
+Admission grade,enrolment,Static entry variable; verify availability locally,numeric,True
+Displaced,enrolment,Static entry variable; verify availability locally,categorical,True
+Educational special needs,enrolment,Static entry variable; verify availability locally,categorical,True
+Debtor,excluded,Unverified snapshot timing or unknown field,numeric,False
+Tuition fees up to date,excluded,Unverified snapshot timing or unknown field,numeric,False
+Gender,enrolment,Static entry variable; verify availability locally,categorical,True
+Scholarship holder,excluded,Unverified snapshot timing or unknown field,numeric,False
+Age at enrollment,enrolment,Static entry variable; verify availability locally,numeric,True
+International,enrolment,Static entry variable; verify availability locally,categorical,True
+Curricular units 1st sem (credited),first semester,First semester assessment,numeric,True
+Curricular units 1st sem (enrolled),first semester,First semester assessment,numeric,True
+Curricular units 1st sem (evaluations),first semester,First semester assessment,numeric,True
+Curricular units 1st sem (approved),first semester,First semester assessment,numeric,True
+Curricular units 1st sem (grade),first semester,First semester assessment,numeric,True
+Curricular units 1st sem (without evaluations),first semester,First semester assessment,numeric,True
+Curricular units 2nd sem (credited),excluded,Second semester leakage,numeric,False
+Curricular units 2nd sem (enrolled),excluded,Second semester leakage,numeric,False
+Curricular units 2nd sem (evaluations),excluded,Second semester leakage,numeric,False
+Curricular units 2nd sem (approved),excluded,Second semester leakage,numeric,False
+Curricular units 2nd sem (grade),excluded,Second semester leakage,numeric,False
+Curricular units 2nd sem (without evaluations),excluded,Second semester leakage,numeric,False
+Unemployment rate,excluded,Unverified snapshot timing or unknown field,numeric,False
+Inflation rate,excluded,Unverified snapshot timing or unknown field,numeric,False
+GDP,excluded,Unverified snapshot timing or unknown field,numeric,False
